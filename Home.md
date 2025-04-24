@@ -4,6 +4,7 @@
 [EXIF Format](https://fr.wikipedia.org/wiki/Exchangeable_image_file_format#Liste_des_principales_m%C3%A9tadonn%C3%A9es_EXIF)
 
 [datetime](https://docs.python.org/fr/3.6/library/datetime.html)
+
 [datetime format](https://www.geeksforgeeks.org/python-datetime-strptime-function/)
 
 # Ce que fait le code
